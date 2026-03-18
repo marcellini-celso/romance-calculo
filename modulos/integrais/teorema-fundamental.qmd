@@ -1,0 +1,11 @@
+---
+title: "Teorema fundamental"
+---
+
+# Teorema fundamental
+
+Capítulo em construção.
+
+::: {.callout-note}
+Use o arquivo  como base para desenvolver este capítulo.
+:::

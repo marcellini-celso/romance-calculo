@@ -1,0 +1,30 @@
+---
+title: "Romance da Matemática"
+---
+
+# Romance da Matemática: Cálculo Diferencial e Integral
+
+Bem-vindo ao projeto **Romance da Matemática: Cálculo Diferencial e Integral**.
+
+Este site foi concebido como um **livro digital vivo**, reunindo rigor matemático, clareza didática, visualidade e uma narrativa autoral para o estudo do cálculo.
+
+## O que você encontrará aqui
+
+- fundamentos e pré-cálculo essencial
+- limites e continuidade
+- derivadas e suas aplicações
+- integrais e técnicas de integração
+- sequências e séries
+- exercícios, mapas mentais e materiais complementares
+
+## Estrutura do projeto
+
+O percurso principal está organizado na barra lateral. Para começar, leia:
+
+1. [Apresentação](apresentacao.qmd)
+2. [Como estudar](como-estudar.qmd)
+3. [Mapa do cálculo](mapa-calculo.qmd)
+
+::: {.callout-note}
+Este projeto servirá futuramente como base de conteúdo para **Trilhas do Marcellini: Cálculo Diferencial e Integral**.
+:::

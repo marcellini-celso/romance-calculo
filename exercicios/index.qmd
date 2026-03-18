@@ -1,0 +1,11 @@
+---
+title: "Exercícios"
+---
+
+# Exercícios
+
+Esta seção reunirá listas por módulo, com organização em três níveis:
+
+- básico
+- intermediário
+- aprofundamento

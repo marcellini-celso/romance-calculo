@@ -1,0 +1,19 @@
+PLANO-MESTRE
+Romance da Matemática: Cálculo Diferencial e Integral
+
+Documento fundador do projeto.
+
+1. Missão do projeto
+Criar uma obra digital autoral de Cálculo Diferencial e Integral que una rigor matemático, clareza didática, beleza visual, narrativa envolvente e reaproveitamento futuro em trilhas de aprendizagem.
+
+2. Papel do Projeto 1
+Projeto 1 = conteúdo-base.
+Projeto 2 = trilha pedagógica baseada nesse conteúdo.
+
+3. Público-alvo
+- estudantes de graduação inicial
+- autodidatas
+- alunos em transição do pré-cálculo para o cálculo
+
+4. Estrutura macro
+Funções → Limites → Continuidade → Derivadas → Aplicações → Integrais → Técnicas → Aplicações → Séries.

@@ -1,0 +1,24 @@
+---
+title: "Como estudar"
+---
+
+# Como estudar
+
+Uma boa forma de percorrer este material é seguir o fluxo:
+
+1. leitura da ideia central
+2. estudo das definições e propriedades
+3. análise dos exemplos resolvidos
+4. tentativa dos exercícios por nível
+5. revisão com resumo e mapa mental
+
+## Recomendação de ritmo
+
+- avance um tópico por vez
+- revise antes de seguir adiante
+- refaça exemplos sem consultar a solução
+- use gráficos e visualizações sempre que possível
+
+::: {.callout-tip}
+No futuro, esta organização será absorvida pelo projeto **Trilhas do Marcellini**, com percursos guiados e checkpoints.
+:::

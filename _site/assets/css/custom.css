@@ -1,0 +1,62 @@
+/* Romance da Matemática — identidade visual inicial */
+
+:root {
+  --rm-radius: 12px;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+p,
+li {
+  line-height: 1.72;
+}
+
+.quarto-title-block .title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-navigation .sidebar-item {
+  line-height: 1.35;
+}
+
+.sidebar nav[role="doc-toc"] {
+  font-size: 0.95rem;
+}
+
+.callout {
+  border-radius: var(--rm-radius);
+}
+
+.callout.callout-style-default {
+  border-left-width: 0.35rem;
+}
+
+blockquote {
+  border-left: 4px solid rgba(0, 0, 0, 0.18);
+  padding-left: 1rem;
+  font-style: italic;
+}
+
+code {
+  font-size: 0.92em;
+}
+
+pre {
+  border-radius: var(--rm-radius);
+}
+
+img {
+  border-radius: 10px;
+}
+
+.quarto-listing-category,
+.badge {
+  border-radius: 999px;
+}

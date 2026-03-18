@@ -1,0 +1,36 @@
+---
+title: "Mapa do Cálculo"
+---
+
+# Mapa do Cálculo
+
+O fluxo conceitual central do curso é:
+
+```text
+Funções
+   ↓
+Limites
+   ↓
+Continuidade
+   ↓
+Derivadas
+   ↓
+Aplicações das Derivadas
+   ↓
+Integrais
+   ↓
+Técnicas de Integração
+   ↓
+Aplicações das Integrais
+   ↓
+Sequências e Séries
+```
+
+## DNA conceitual do projeto
+
+- **Funções**: ponto de partida
+- **Limites**: comportamento local
+- **Continuidade**: regularidade
+- **Derivadas**: taxa de variação
+- **Integrais**: acumulação
+- **Séries**: infinito estruturado

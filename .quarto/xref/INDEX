@@ -1,0 +1,134 @@
+{
+  "modulos/precalculo/funcoes.qmd": {
+    "funcoes.html": "a6bc7e60"
+  },
+  "modulos/precalculo/graficos.qmd": {
+    "graficos.html": "bac15276"
+  },
+  "modulos/precalculo/funcoes-elementares.qmd": {
+    "funcoes-elementares.html": "817dedb0"
+  },
+  "modulos/limites/ideia-limite.qmd": {
+    "ideia-limite.html": "b1564e55"
+  },
+  "modulos/limites/limites-laterais.qmd": {
+    "limites-laterais.html": "1ab7bdca"
+  },
+  "modulos/limites/limites-infinitos.qmd": {
+    "limites-infinitos.html": "ebd9692a"
+  },
+  "modulos/limites/assintotas.qmd": {
+    "assintotas.html": "7d7e8ff2"
+  },
+  "modulos/continuidade/definicao.qmd": {
+    "definicao.html": "4dfef746"
+  },
+  "modulos/continuidade/teoremas.qmd": {
+    "teoremas.html": "cd24790d"
+  },
+  "modulos/continuidade/descontinuidades.qmd": {
+    "descontinuidades.html": "0224c7b7"
+  },
+  "modulos/derivadas/taxa-variacao.qmd": {
+    "taxa-variacao.html": "f4d5a4f0"
+  },
+  "modulos/derivadas/definicao.qmd": {
+    "definicao.html": "add85614"
+  },
+  "modulos/derivadas/regras.qmd": {
+    "regras.html": "189a378e"
+  },
+  "modulos/derivadas/regra-cadeia.qmd": {
+    "regra-cadeia.html": "2c4318fa"
+  },
+  "modulos/derivadas/derivacao-implicita.qmd": {
+    "derivacao-implicita.html": "081d8180"
+  },
+  "modulos/aplicacoes-derivadas/crescimento.qmd": {
+    "crescimento.html": "e0f09978"
+  },
+  "modulos/aplicacoes-derivadas/concavidade.qmd": {
+    "concavidade.html": "bff766f1"
+  },
+  "modulos/aplicacoes-derivadas/extremos.qmd": {
+    "extremos.html": "57287077"
+  },
+  "modulos/aplicacoes-derivadas/otimizacao.qmd": {
+    "otimizacao.html": "28d389c7"
+  },
+  "modulos/aplicacoes-derivadas/esboco-graficos.qmd": {
+    "esboco-graficos.html": "ea738b6d"
+  },
+  "modulos/integrais/antiderivadas.qmd": {
+    "antiderivadas.html": "1acd51d1"
+  },
+  "modulos/integrais/soma-riemann.qmd": {
+    "soma-riemann.html": "03428950"
+  },
+  "modulos/integrais/integral-definida.qmd": {
+    "integral-definida.html": "e1db56bc"
+  },
+  "modulos/integrais/teorema-fundamental.qmd": {
+    "teorema-fundamental.html": "7d2f9c27"
+  },
+  "modulos/integracao/substituicao.qmd": {
+    "substituicao.html": "a808120d"
+  },
+  "modulos/integracao/por-partes.qmd": {
+    "por-partes.html": "c11ca1db"
+  },
+  "modulos/integracao/fracoes-parciais.qmd": {
+    "fracoes-parciais.html": "3698b356"
+  },
+  "modulos/aplicacoes-integrais/area.qmd": {
+    "area.html": "3c28764c"
+  },
+  "modulos/aplicacoes-integrais/volume.qmd": {
+    "volume.html": "695b54ec"
+  },
+  "modulos/aplicacoes-integrais/comprimento-arco.qmd": {
+    "comprimento-arco.html": "beadc198"
+  },
+  "modulos/series/sequencias.qmd": {
+    "sequencias.html": "0a0dcd9e"
+  },
+  "modulos/series/series.qmd": {
+    "series.html": "036582fa"
+  },
+  "modulos/series/convergencia.qmd": {
+    "convergencia.html": "b57e4ee0"
+  },
+  "modulos/series/taylor.qmd": {
+    "taylor.html": "5507e643"
+  },
+  "exercicios/index.qmd": {
+    "index.html": "92deea8a"
+  },
+  "materiais/index.qmd": {
+    "index.html": "01e2be21"
+  },
+  "docs/planos/roadmap-projeto.md": {
+    "roadmap-projeto.html": "b985b16d"
+  },
+  "docs/producao/checklist-capitulos.md": {
+    "checklist-capitulos.html": "c67d9b89"
+  },
+  "templates/capitulo.qmd": {
+    "capitulo.html": "436d130d"
+  },
+  "index.qmd": {
+    "index.html": "0cba8a98"
+  },
+  "apresentacao.qmd": {
+    "apresentacao.html": "e3d47e33"
+  },
+  "como-estudar.qmd": {
+    "como-estudar.html": "c2967ffc"
+  },
+  "mapa-calculo.qmd": {
+    "mapa-calculo.html": "2b43bc69"
+  },
+  "autor.qmd": {
+    "autor.html": "6a4934fe"
+  }
+}

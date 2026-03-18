@@ -1,0 +1,152 @@
+project:
+  type: website
+  output-dir: _site
+  preview:
+    port: 4200
+    browser: true
+
+website:
+  title: "Romance da Matemática — Cálculo Diferencial e Integral"
+  description: "Uma obra digital autoral de Cálculo Diferencial e Integral, com rigor, clareza didática, beleza visual e narrativa matemática."
+  site-url: "https://romancedamatematica.com.br"
+  favicon: imagens/favicon.png
+  reader-mode: true
+  page-navigation: true
+  bread-crumbs: true
+  back-to-top-navigation: true
+  search:
+    location: sidebar
+    type: textbox
+    copy-button: true
+  navbar:
+    logo: imagens/favicon.png
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Início
+      - href: apresentacao.qmd
+        text: O Projeto
+      - href: como-estudar.qmd
+        text: Como Estudar
+      - href: mapa-calculo.qmd
+        text: Mapa do Cálculo
+      - href: exercicios/index.qmd
+        text: Exercícios
+      - href: materiais/index.qmd
+        text: Materiais
+      - href: autor.qmd
+        text: Sobre
+    right:
+      - text: "Romance da Matemática"
+        href: index.qmd
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 1
+    contents:
+      - section: "Introdução"
+        contents:
+          - apresentacao.qmd
+          - como-estudar.qmd
+          - mapa-calculo.qmd
+
+      - section: "Parte I — Fundamentos"
+        contents:
+          - modulos/precalculo/funcoes.qmd
+          - modulos/precalculo/graficos.qmd
+          - modulos/precalculo/funcoes-elementares.qmd
+
+      - section: "Parte II — Limites"
+        contents:
+          - modulos/limites/ideia-limite.qmd
+          - modulos/limites/limites-laterais.qmd
+          - modulos/limites/limites-infinitos.qmd
+          - modulos/limites/assintotas.qmd
+
+      - section: "Parte III — Continuidade"
+        contents:
+          - modulos/continuidade/definicao.qmd
+          - modulos/continuidade/teoremas.qmd
+          - modulos/continuidade/descontinuidades.qmd
+
+      - section: "Parte IV — Derivadas"
+        contents:
+          - modulos/derivadas/taxa-variacao.qmd
+          - modulos/derivadas/definicao.qmd
+          - modulos/derivadas/regras.qmd
+          - modulos/derivadas/regra-cadeia.qmd
+          - modulos/derivadas/derivacao-implicita.qmd
+
+      - section: "Parte V — Aplicações das Derivadas"
+        contents:
+          - modulos/aplicacoes-derivadas/crescimento.qmd
+          - modulos/aplicacoes-derivadas/concavidade.qmd
+          - modulos/aplicacoes-derivadas/extremos.qmd
+          - modulos/aplicacoes-derivadas/otimizacao.qmd
+          - modulos/aplicacoes-derivadas/esboco-graficos.qmd
+
+      - section: "Parte VI — Integrais"
+        contents:
+          - modulos/integrais/antiderivadas.qmd
+          - modulos/integrais/soma-riemann.qmd
+          - modulos/integrais/integral-definida.qmd
+          - modulos/integrais/teorema-fundamental.qmd
+
+      - section: "Parte VII — Técnicas de Integração"
+        contents:
+          - modulos/integracao/substituicao.qmd
+          - modulos/integracao/por-partes.qmd
+          - modulos/integracao/fracoes-parciais.qmd
+
+      - section: "Parte VIII — Aplicações das Integrais"
+        contents:
+          - modulos/aplicacoes-integrais/area.qmd
+          - modulos/aplicacoes-integrais/volume.qmd
+          - modulos/aplicacoes-integrais/comprimento-arco.qmd
+
+      - section: "Parte IX — Sequências e Séries"
+        contents:
+          - modulos/series/sequencias.qmd
+          - modulos/series/series.qmd
+          - modulos/series/convergencia.qmd
+          - modulos/series/taylor.qmd
+
+      - section: "Apoio"
+        contents:
+          - exercicios/index.qmd
+          - materiais/index.qmd
+          - autor.qmd
+
+format:
+  html:
+    lang: pt-BR
+    theme: cosmo
+    css: assets/css/custom.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    anchor-sections: true
+    email-obfuscation: javascript
+    grid:
+      sidebar-width: 290px
+      body-width: 960px
+      margin-width: 240px
+    include-in-header:
+      text: |
+        <meta name="author" content="Celso Marcellini">
+        <meta name="keywords" content="cálculo diferencial e integral, cálculo, matemática, limites, derivadas, integrais, romance da matemática">
+        <meta property="og:site_name" content="Romance da Matemática">
+        <meta property="og:locale" content="pt_BR">
+        <meta name="twitter:card" content="summary_large_image">
+
+execute:
+  freeze: auto
+  echo: true
+  warning: false
+  message: false
+
+editor: visual

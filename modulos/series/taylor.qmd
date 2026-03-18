@@ -1,0 +1,11 @@
+---
+title: "Taylor"
+---
+
+# Taylor
+
+Capítulo em construção.
+
+::: {.callout-note}
+Use o arquivo  como base para desenvolver este capítulo.
+:::

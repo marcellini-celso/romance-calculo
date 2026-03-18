@@ -1,0 +1,77 @@
+---
+title: "Título do Capítulo"
+format: html
+---
+
+# Título do Capítulo
+
+## 1. Abertura
+
+Aqui entra a narrativa e a intuição central do tema.
+
+## 2. Objetivos de aprendizagem
+
+Ao final deste capítulo, você será capaz de:
+
+- [ ] objetivo 1
+- [ ] objetivo 2
+- [ ] objetivo 3
+
+## 3. Ideia central
+
+Apresente o conceito em linguagem natural e com intuição.
+
+## 4. Desenvolvimento matemático
+
+Inclua definições, propriedades, teoremas e demonstrações quando necessário.
+
+$$
+f'(x) = \lim_{h \to 0} \frac{f(x+h)-f(x)}{h}
+$$
+
+## 5. Interpretação gráfica/geométrica
+
+Explique o conceito visualmente.
+
+## 6. Exemplos resolvidos
+
+### Exemplo 1
+
+Problema e solução passo a passo.
+
+## 7. Erros comuns
+
+- erro 1
+- erro 2
+- erro 3
+
+## 8. Exercícios
+
+### Nível 1 — Básico
+
+1. exercício
+
+### Nível 2 — Intermediário
+
+1. exercício
+
+### Nível 3 — Aprofundamento
+
+1. exercício
+
+## 9. Resumo final
+
+- ideia-chave 1
+- ideia-chave 2
+- ideia-chave 3
+
+## 10. Mapa mental
+
+Inserir imagem ou referência ao mapa no FreePlane.
+
+## 11. Metadados
+
+- Nível:
+- Pré-requisitos:
+- Tempo estimado:
+- Tags:

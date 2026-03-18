@@ -1,0 +1,26 @@
+---
+title: "Apresentação"
+---
+
+# Apresentação
+
+O **Romance da Matemática: Cálculo Diferencial e Integral** nasce com a proposta de apresentar o cálculo como uma linguagem para compreender **variação** e **acumulação**.
+
+Mais do que um curso tradicional, este projeto pretende ser uma obra digital autoral, organizada como uma coleção de capítulos interligados, com textos, exemplos, exercícios, gráficos, mapas mentais e materiais complementares.
+
+## Missão
+
+Criar uma obra digital de cálculo que una:
+
+- rigor matemático
+- clareza didática
+- beleza visual
+- profundidade conceitual
+- reaproveitamento futuro em trilhas de aprendizagem
+
+## Público-alvo
+
+- estudantes de graduação inicial
+- autodidatas
+- alunos em transição do pré-cálculo para o cálculo
+- leitores interessados em matemática como cultura intelectual

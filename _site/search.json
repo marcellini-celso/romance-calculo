@@ -1,0 +1,677 @@
+[
+  {
+    "objectID": "autor.html",
+    "href": "autor.html",
+    "title": "Sobre o autor",
+    "section": "",
+    "text": "Sobre o autor\nPágina reservada para apresentação do autor, trajetória acadêmica, proposta editorial e vínculos com os demais projetos do ecossistema Marcellini.\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Apoio",
+      "Sobre o autor"
+    ]
+  },
+  {
+    "objectID": "como-estudar.html",
+    "href": "como-estudar.html",
+    "title": "Como estudar",
+    "section": "",
+    "text": "Uma boa forma de percorrer este material é seguir o fluxo:\n\nleitura da ideia central\nestudo das definições e propriedades\nanálise dos exemplos resolvidos\ntentativa dos exercícios por nível\nrevisão com resumo e mapa mental\n\n\n\n\navance um tópico por vez\nrevise antes de seguir adiante\nrefaça exemplos sem consultar a solução\nuse gráficos e visualizações sempre que possível\n\n\n\n\n\n\n\nDica\n\n\n\nNo futuro, esta organização será absorvida pelo projeto Trilhas do Marcellini, com percursos guiados e checkpoints.",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Como estudar"
+    ]
+  },
+  {
+    "objectID": "como-estudar.html#recomendação-de-ritmo",
+    "href": "como-estudar.html#recomendação-de-ritmo",
+    "title": "Como estudar",
+    "section": "",
+    "text": "avance um tópico por vez\nrevise antes de seguir adiante\nrefaça exemplos sem consultar a solução\nuse gráficos e visualizações sempre que possível\n\n\n\n\n\n\n\nDica\n\n\n\nNo futuro, esta organização será absorvida pelo projeto Trilhas do Marcellini, com percursos guiados e checkpoints.",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Como estudar"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Romance da Matemática",
+    "section": "",
+    "text": "Bem-vindo ao projeto Romance da Matemática: Cálculo Diferencial e Integral.\nEste site foi concebido como um livro digital vivo, reunindo rigor matemático, clareza didática, visualidade e uma narrativa autoral para o estudo do cálculo.\n\n\n\nfundamentos e pré-cálculo essencial\nlimites e continuidade\nderivadas e suas aplicações\nintegrais e técnicas de integração\nsequências e séries\nexercícios, mapas mentais e materiais complementares\n\n\n\n\nO percurso principal está organizado na barra lateral. Para começar, leia:\n\nApresentação\nComo estudar\nMapa do cálculo\n\n\n\n\n\n\n\nNota\n\n\n\nEste projeto servirá futuramente como base de conteúdo para Trilhas do Marcellini: Cálculo Diferencial e Integral."
+  },
+  {
+    "objectID": "index.html#o-que-você-encontrará-aqui",
+    "href": "index.html#o-que-você-encontrará-aqui",
+    "title": "Romance da Matemática",
+    "section": "",
+    "text": "fundamentos e pré-cálculo essencial\nlimites e continuidade\nderivadas e suas aplicações\nintegrais e técnicas de integração\nsequências e séries\nexercícios, mapas mentais e materiais complementares"
+  },
+  {
+    "objectID": "index.html#estrutura-do-projeto",
+    "href": "index.html#estrutura-do-projeto",
+    "title": "Romance da Matemática",
+    "section": "",
+    "text": "O percurso principal está organizado na barra lateral. Para começar, leia:\n\nApresentação\nComo estudar\nMapa do cálculo\n\n\n\n\n\n\n\nNota\n\n\n\nEste projeto servirá futuramente como base de conteúdo para Trilhas do Marcellini: Cálculo Diferencial e Integral."
+  },
+  {
+    "objectID": "docs/producao/checklist-capitulos.html",
+    "href": "docs/producao/checklist-capitulos.html",
+    "title": "Checklist de capítulo",
+    "section": "",
+    "text": "Checklist de capítulo\n\nintrodução narrativa escrita\nobjetivos de aprendizagem definidos\ndesenvolvimento principal completo\nexemplos resolvidos incluídos\nfiguras ou gráficos inseridos\nexercícios básicos criados\nexercícios intermediários criados\nexercícios avançados criados\nresumo final escrito\nmapa mental produzido\nrevisão matemática realizada\nrevisão de linguagem realizada\npágina renderizada sem erros no Quarto\npublicado no site\n\n\n\n\n\n De volta ao topo"
+  },
+  {
+    "objectID": "materiais/index.html",
+    "href": "materiais/index.html",
+    "title": "Materiais",
+    "section": "",
+    "text": "Materiais\nEspaço para PDFs, resumos, guias de revisão e materiais complementares.\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Apoio",
+      "Materiais"
+    ]
+  },
+  {
+    "objectID": "modulos/series/taylor.html",
+    "href": "modulos/series/taylor.html",
+    "title": "Taylor",
+    "section": "",
+    "text": "Taylor\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IX — Sequências e Séries",
+      "Taylor"
+    ]
+  },
+  {
+    "objectID": "modulos/series/series.html",
+    "href": "modulos/series/series.html",
+    "title": "Series",
+    "section": "",
+    "text": "Series\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IX — Sequências e Séries",
+      "Series"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-integrais/comprimento-arco.html",
+    "href": "modulos/aplicacoes-integrais/comprimento-arco.html",
+    "title": "Comprimento arco",
+    "section": "",
+    "text": "Comprimento arco\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VIII — Aplicações das Integrais",
+      "Comprimento arco"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-integrais/area.html",
+    "href": "modulos/aplicacoes-integrais/area.html",
+    "title": "Area",
+    "section": "",
+    "text": "Area\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VIII — Aplicações das Integrais",
+      "Area"
+    ]
+  },
+  {
+    "objectID": "modulos/integracao/por-partes.html",
+    "href": "modulos/integracao/por-partes.html",
+    "title": "Por partes",
+    "section": "",
+    "text": "Por partes\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VII — Técnicas de Integração",
+      "Por partes"
+    ]
+  },
+  {
+    "objectID": "modulos/integrais/teorema-fundamental.html",
+    "href": "modulos/integrais/teorema-fundamental.html",
+    "title": "Teorema fundamental",
+    "section": "",
+    "text": "Teorema fundamental\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VI — Integrais",
+      "Teorema fundamental"
+    ]
+  },
+  {
+    "objectID": "modulos/integrais/soma-riemann.html",
+    "href": "modulos/integrais/soma-riemann.html",
+    "title": "Soma riemann",
+    "section": "",
+    "text": "Soma riemann\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VI — Integrais",
+      "Soma riemann"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-derivadas/esboco-graficos.html",
+    "href": "modulos/aplicacoes-derivadas/esboco-graficos.html",
+    "title": "Esboco graficos",
+    "section": "",
+    "text": "Esboco graficos\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte V — Aplicações das Derivadas",
+      "Esboco graficos"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-derivadas/extremos.html",
+    "href": "modulos/aplicacoes-derivadas/extremos.html",
+    "title": "Extremos",
+    "section": "",
+    "text": "Extremos\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte V — Aplicações das Derivadas",
+      "Extremos"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-derivadas/crescimento.html",
+    "href": "modulos/aplicacoes-derivadas/crescimento.html",
+    "title": "Crescimento",
+    "section": "",
+    "text": "Crescimento\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte V — Aplicações das Derivadas",
+      "Crescimento"
+    ]
+  },
+  {
+    "objectID": "modulos/derivadas/regra-cadeia.html",
+    "href": "modulos/derivadas/regra-cadeia.html",
+    "title": "Regra cadeia",
+    "section": "",
+    "text": "Regra cadeia\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IV — Derivadas",
+      "Regra cadeia"
+    ]
+  },
+  {
+    "objectID": "modulos/derivadas/definicao.html",
+    "href": "modulos/derivadas/definicao.html",
+    "title": "Definicao",
+    "section": "",
+    "text": "Definicao\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IV — Derivadas",
+      "Definicao"
+    ]
+  },
+  {
+    "objectID": "modulos/continuidade/descontinuidades.html",
+    "href": "modulos/continuidade/descontinuidades.html",
+    "title": "Descontinuidades",
+    "section": "",
+    "text": "Descontinuidades\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte III — Continuidade",
+      "Descontinuidades"
+    ]
+  },
+  {
+    "objectID": "modulos/continuidade/definicao.html",
+    "href": "modulos/continuidade/definicao.html",
+    "title": "Definicao",
+    "section": "",
+    "text": "Definicao\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte III — Continuidade",
+      "Definicao"
+    ]
+  },
+  {
+    "objectID": "modulos/limites/limites-infinitos.html",
+    "href": "modulos/limites/limites-infinitos.html",
+    "title": "Limites infinitos",
+    "section": "",
+    "text": "Limites infinitos\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte II — Limites",
+      "Limites infinitos"
+    ]
+  },
+  {
+    "objectID": "modulos/limites/ideia-limite.html",
+    "href": "modulos/limites/ideia-limite.html",
+    "title": "Ideia limite",
+    "section": "",
+    "text": "Ideia limite\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte II — Limites",
+      "Ideia limite"
+    ]
+  },
+  {
+    "objectID": "modulos/precalculo/graficos.html",
+    "href": "modulos/precalculo/graficos.html",
+    "title": "Graficos",
+    "section": "",
+    "text": "Graficos\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte I — Fundamentos",
+      "Graficos"
+    ]
+  },
+  {
+    "objectID": "modulos/precalculo/funcoes.html",
+    "href": "modulos/precalculo/funcoes.html",
+    "title": "Funcoes",
+    "section": "",
+    "text": "Funcoes\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte I — Fundamentos",
+      "Funcoes"
+    ]
+  },
+  {
+    "objectID": "modulos/precalculo/funcoes-elementares.html",
+    "href": "modulos/precalculo/funcoes-elementares.html",
+    "title": "Funcoes elementares",
+    "section": "",
+    "text": "Funcoes elementares\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte I — Fundamentos",
+      "Funcoes elementares"
+    ]
+  },
+  {
+    "objectID": "modulos/limites/limites-laterais.html",
+    "href": "modulos/limites/limites-laterais.html",
+    "title": "Limites laterais",
+    "section": "",
+    "text": "Limites laterais\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte II — Limites",
+      "Limites laterais"
+    ]
+  },
+  {
+    "objectID": "modulos/limites/assintotas.html",
+    "href": "modulos/limites/assintotas.html",
+    "title": "Assintotas",
+    "section": "",
+    "text": "Assintotas\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte II — Limites",
+      "Assintotas"
+    ]
+  },
+  {
+    "objectID": "modulos/continuidade/teoremas.html",
+    "href": "modulos/continuidade/teoremas.html",
+    "title": "Teoremas",
+    "section": "",
+    "text": "Teoremas\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte III — Continuidade",
+      "Teoremas"
+    ]
+  },
+  {
+    "objectID": "modulos/derivadas/taxa-variacao.html",
+    "href": "modulos/derivadas/taxa-variacao.html",
+    "title": "Taxa variacao",
+    "section": "",
+    "text": "Taxa variacao\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IV — Derivadas",
+      "Taxa variacao"
+    ]
+  },
+  {
+    "objectID": "modulos/derivadas/regras.html",
+    "href": "modulos/derivadas/regras.html",
+    "title": "Regras",
+    "section": "",
+    "text": "Regras\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IV — Derivadas",
+      "Regras"
+    ]
+  },
+  {
+    "objectID": "modulos/derivadas/derivacao-implicita.html",
+    "href": "modulos/derivadas/derivacao-implicita.html",
+    "title": "Derivacao implicita",
+    "section": "",
+    "text": "Derivacao implicita\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IV — Derivadas",
+      "Derivacao implicita"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-derivadas/concavidade.html",
+    "href": "modulos/aplicacoes-derivadas/concavidade.html",
+    "title": "Concavidade",
+    "section": "",
+    "text": "Concavidade\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte V — Aplicações das Derivadas",
+      "Concavidade"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-derivadas/otimizacao.html",
+    "href": "modulos/aplicacoes-derivadas/otimizacao.html",
+    "title": "Otimizacao",
+    "section": "",
+    "text": "Otimizacao\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte V — Aplicações das Derivadas",
+      "Otimizacao"
+    ]
+  },
+  {
+    "objectID": "modulos/integrais/antiderivadas.html",
+    "href": "modulos/integrais/antiderivadas.html",
+    "title": "Antiderivadas",
+    "section": "",
+    "text": "Antiderivadas\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VI — Integrais",
+      "Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "modulos/integrais/integral-definida.html",
+    "href": "modulos/integrais/integral-definida.html",
+    "title": "Integral definida",
+    "section": "",
+    "text": "Integral definida\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VI — Integrais",
+      "Integral definida"
+    ]
+  },
+  {
+    "objectID": "modulos/integracao/substituicao.html",
+    "href": "modulos/integracao/substituicao.html",
+    "title": "Substituicao",
+    "section": "",
+    "text": "Substituicao\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VII — Técnicas de Integração",
+      "Substituicao"
+    ]
+  },
+  {
+    "objectID": "modulos/integracao/fracoes-parciais.html",
+    "href": "modulos/integracao/fracoes-parciais.html",
+    "title": "Fracoes parciais",
+    "section": "",
+    "text": "Fracoes parciais\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VII — Técnicas de Integração",
+      "Fracoes parciais"
+    ]
+  },
+  {
+    "objectID": "modulos/aplicacoes-integrais/volume.html",
+    "href": "modulos/aplicacoes-integrais/volume.html",
+    "title": "Volume",
+    "section": "",
+    "text": "Volume\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte VIII — Aplicações das Integrais",
+      "Volume"
+    ]
+  },
+  {
+    "objectID": "modulos/series/sequencias.html",
+    "href": "modulos/series/sequencias.html",
+    "title": "Sequencias",
+    "section": "",
+    "text": "Sequencias\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IX — Sequências e Séries",
+      "Sequencias"
+    ]
+  },
+  {
+    "objectID": "modulos/series/convergencia.html",
+    "href": "modulos/series/convergencia.html",
+    "title": "Convergencia",
+    "section": "",
+    "text": "Convergencia\nCapítulo em construção.\n\n\n\n\n\n\nNota\n\n\n\nUse o arquivo como base para desenvolver este capítulo.\n\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Parte IX — Sequências e Séries",
+      "Convergencia"
+    ]
+  },
+  {
+    "objectID": "exercicios/index.html",
+    "href": "exercicios/index.html",
+    "title": "Exercícios",
+    "section": "",
+    "text": "Exercícios\nEsta seção reunirá listas por módulo, com organização em três níveis:\n\nbásico\nintermediário\naprofundamento\n\n\n\n\n\n De volta ao topo",
+    "crumbs": [
+      "Início",
+      "Apoio",
+      "Exercícios"
+    ]
+  },
+  {
+    "objectID": "docs/planos/roadmap-projeto.html",
+    "href": "docs/planos/roadmap-projeto.html",
+    "title": "Roadmap — Romance da Matemática: Cálculo",
+    "section": "",
+    "text": "mapa geral do cálculo\nestrutura do site\npáginas iniciais\n\n\n\n\n\npré-cálculo essencial\nlimites\ncontinuidade\nderivadas\n\n\n\n\n\nintegral definida\nteorema fundamental\ntécnicas de integração\n\n\n\n\n\naplicações\nséries\napêndices"
+  },
+  {
+    "objectID": "docs/planos/roadmap-projeto.html#fase-1-estrutura",
+    "href": "docs/planos/roadmap-projeto.html#fase-1-estrutura",
+    "title": "Roadmap — Romance da Matemática: Cálculo",
+    "section": "",
+    "text": "mapa geral do cálculo\nestrutura do site\npáginas iniciais"
+  },
+  {
+    "objectID": "docs/planos/roadmap-projeto.html#fase-2-núcleo",
+    "href": "docs/planos/roadmap-projeto.html#fase-2-núcleo",
+    "title": "Roadmap — Romance da Matemática: Cálculo",
+    "section": "",
+    "text": "pré-cálculo essencial\nlimites\ncontinuidade\nderivadas"
+  },
+  {
+    "objectID": "docs/planos/roadmap-projeto.html#fase-3-integrais",
+    "href": "docs/planos/roadmap-projeto.html#fase-3-integrais",
+    "title": "Roadmap — Romance da Matemática: Cálculo",
+    "section": "",
+    "text": "integral definida\nteorema fundamental\ntécnicas de integração"
+  },
+  {
+    "objectID": "docs/planos/roadmap-projeto.html#fase-4-expansão",
+    "href": "docs/planos/roadmap-projeto.html#fase-4-expansão",
+    "title": "Roadmap — Romance da Matemática: Cálculo",
+    "section": "",
+    "text": "aplicações\nséries\napêndices"
+  },
+  {
+    "objectID": "templates/capitulo.html",
+    "href": "templates/capitulo.html",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Aqui entra a narrativa e a intuição central do tema.\n\n\n\nAo final deste capítulo, você será capaz de:\n\nobjetivo 1\nobjetivo 2\nobjetivo 3\n\n\n\n\nApresente o conceito em linguagem natural e com intuição.\n\n\n\nInclua definições, propriedades, teoremas e demonstrações quando necessário.\n\\[\nf'(x) = \\lim_{h \\to 0} \\frac{f(x+h)-f(x)}{h}\n\\]\n\n\n\nExplique o conceito visualmente.\n\n\n\n\n\nProblema e solução passo a passo.\n\n\n\n\n\nerro 1\nerro 2\nerro 3\n\n\n\n\n\n\n\nexercício\n\n\n\n\n\nexercício\n\n\n\n\n\nexercício\n\n\n\n\n\n\nideia-chave 1\nideia-chave 2\nideia-chave 3\n\n\n\n\nInserir imagem ou referência ao mapa no FreePlane.\n\n\n\n\nNível:\nPré-requisitos:\nTempo estimado:\nTags:"
+  },
+  {
+    "objectID": "templates/capitulo.html#abertura",
+    "href": "templates/capitulo.html#abertura",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Aqui entra a narrativa e a intuição central do tema."
+  },
+  {
+    "objectID": "templates/capitulo.html#objetivos-de-aprendizagem",
+    "href": "templates/capitulo.html#objetivos-de-aprendizagem",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Ao final deste capítulo, você será capaz de:\n\nobjetivo 1\nobjetivo 2\nobjetivo 3"
+  },
+  {
+    "objectID": "templates/capitulo.html#ideia-central",
+    "href": "templates/capitulo.html#ideia-central",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Apresente o conceito em linguagem natural e com intuição."
+  },
+  {
+    "objectID": "templates/capitulo.html#desenvolvimento-matemático",
+    "href": "templates/capitulo.html#desenvolvimento-matemático",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Inclua definições, propriedades, teoremas e demonstrações quando necessário.\n\\[\nf'(x) = \\lim_{h \\to 0} \\frac{f(x+h)-f(x)}{h}\n\\]"
+  },
+  {
+    "objectID": "templates/capitulo.html#interpretação-gráficageométrica",
+    "href": "templates/capitulo.html#interpretação-gráficageométrica",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Explique o conceito visualmente."
+  },
+  {
+    "objectID": "templates/capitulo.html#exemplos-resolvidos",
+    "href": "templates/capitulo.html#exemplos-resolvidos",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Problema e solução passo a passo."
+  },
+  {
+    "objectID": "templates/capitulo.html#erros-comuns",
+    "href": "templates/capitulo.html#erros-comuns",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "erro 1\nerro 2\nerro 3"
+  },
+  {
+    "objectID": "templates/capitulo.html#exercícios",
+    "href": "templates/capitulo.html#exercícios",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "exercício\n\n\n\n\n\nexercício\n\n\n\n\n\nexercício"
+  },
+  {
+    "objectID": "templates/capitulo.html#resumo-final",
+    "href": "templates/capitulo.html#resumo-final",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "ideia-chave 1\nideia-chave 2\nideia-chave 3"
+  },
+  {
+    "objectID": "templates/capitulo.html#mapa-mental",
+    "href": "templates/capitulo.html#mapa-mental",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Inserir imagem ou referência ao mapa no FreePlane."
+  },
+  {
+    "objectID": "templates/capitulo.html#metadados",
+    "href": "templates/capitulo.html#metadados",
+    "title": "Título do Capítulo",
+    "section": "",
+    "text": "Nível:\nPré-requisitos:\nTempo estimado:\nTags:"
+  },
+  {
+    "objectID": "apresentacao.html",
+    "href": "apresentacao.html",
+    "title": "Apresentação",
+    "section": "",
+    "text": "O Romance da Matemática: Cálculo Diferencial e Integral nasce com a proposta de apresentar o cálculo como uma linguagem para compreender variação e acumulação.\nMais do que um curso tradicional, este projeto pretende ser uma obra digital autoral, organizada como uma coleção de capítulos interligados, com textos, exemplos, exercícios, gráficos, mapas mentais e materiais complementares.\n\n\nCriar uma obra digital de cálculo que una:\n\nrigor matemático\nclareza didática\nbeleza visual\nprofundidade conceitual\nreaproveitamento futuro em trilhas de aprendizagem\n\n\n\n\n\nestudantes de graduação inicial\nautodidatas\nalunos em transição do pré-cálculo para o cálculo\nleitores interessados em matemática como cultura intelectual",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "apresentacao.html#missão",
+    "href": "apresentacao.html#missão",
+    "title": "Apresentação",
+    "section": "",
+    "text": "Criar uma obra digital de cálculo que una:\n\nrigor matemático\nclareza didática\nbeleza visual\nprofundidade conceitual\nreaproveitamento futuro em trilhas de aprendizagem",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "apresentacao.html#público-alvo",
+    "href": "apresentacao.html#público-alvo",
+    "title": "Apresentação",
+    "section": "",
+    "text": "estudantes de graduação inicial\nautodidatas\nalunos em transição do pré-cálculo para o cálculo\nleitores interessados em matemática como cultura intelectual",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "mapa-calculo.html",
+    "href": "mapa-calculo.html",
+    "title": "Mapa do Cálculo",
+    "section": "",
+    "text": "O fluxo conceitual central do curso é:\nFunções\n   ↓\nLimites\n   ↓\nContinuidade\n   ↓\nDerivadas\n   ↓\nAplicações das Derivadas\n   ↓\nIntegrais\n   ↓\nTécnicas de Integração\n   ↓\nAplicações das Integrais\n   ↓\nSequências e Séries\n\n\n\nFunções: ponto de partida\nLimites: comportamento local\nContinuidade: regularidade\nDerivadas: taxa de variação\nIntegrais: acumulação\nSéries: infinito estruturado",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Mapa do Cálculo"
+    ]
+  },
+  {
+    "objectID": "mapa-calculo.html#dna-conceitual-do-projeto",
+    "href": "mapa-calculo.html#dna-conceitual-do-projeto",
+    "title": "Mapa do Cálculo",
+    "section": "",
+    "text": "Funções: ponto de partida\nLimites: comportamento local\nContinuidade: regularidade\nDerivadas: taxa de variação\nIntegrais: acumulação\nSéries: infinito estruturado",
+    "crumbs": [
+      "Início",
+      "Introdução",
+      "Mapa do Cálculo"
+    ]
+  }
+]
